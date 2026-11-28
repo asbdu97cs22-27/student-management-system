@@ -1,0 +1,11 @@
+# Install required Python packages
+Django>=5.0,<6.0
+
+# Python version
+# Python 3.12.9
+
+# Code editor
+# Visual Studio Code
+
+# Install command:
+# pip install -r requirements.txt
